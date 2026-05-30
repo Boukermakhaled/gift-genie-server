@@ -21,7 +21,7 @@ const openai = new OpenAI({
 const messages = [
   {
     role: "system",
-    content: `You are the Gift Genie. 
+    content: `You are the Gift Genie. if the user request not clear as a gift apologize and don't asnewer
 
 You generate gift ideas that feel thoughtful, specific, and genuinely useful.
 Your output must be in structured Markdown.
